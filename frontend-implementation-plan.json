@@ -1,0 +1,185 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Women's World Fashion Store Website - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement fixed top navigation header with logo, nav links, smooth scroll, and mobile hamburger menu",
+      "acceptanceCriteria": [
+        "Header is fixed at the top and visible on scroll",
+        "Nav links smoothly scroll to their respective sections",
+        "On mobile (≤768px), nav links are hidden and a hamburger icon toggles them",
+        "Header background subtly shifts gradient on scroll past 100px"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "create",
+          "description": "Create Header component with fixed positioning, logo '👗 Women's World', nav links (Home, About, Products, Contact) with smooth scroll handlers, and hamburger toggle state for mobile. Apply gradient background that shifts on scroll past 100px using scroll event listener."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Header component at the top of the app layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Build full-viewport hero section with store name, subtitle, CTA button, and generated hero background image",
+      "acceptanceCriteria": [
+        "Section fills 100vh",
+        "Headline, subtitle, and CTA button are centered",
+        "FadeInUp entrance animations are applied to headline, subtitle, and button with staggered delays",
+        "CTA button scrolls smoothly to the Contact section"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create HeroSection component with 100vh height, centered content including headline 'Women's World', subtitle 'Your Destination for Fashion & Style in Bhopal', and 'Visit Us Today' CTA button linking to Contact section with smooth scroll. Apply generated hero background image from frontend/public/assets/generated/hero-bg.dim_1440x900.jpg with dark overlay (rgba 0,0,0,0.5). Implement FadeInUp animations with staggered delays using Tailwind animate utilities or inline keyframes."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render HeroSection component in the main layout after Header."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create About section with two-column layout showing welcome text and generated about illustration",
+      "acceptanceCriteria": [
+        "Two-column grid on desktop, single column on mobile",
+        "'Explore Products' button scrolls to the Products section",
+        "Generated about image renders in the right column with rounded corners"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AboutSection.tsx",
+          "operation": "create",
+          "description": "Create AboutSection component with two-column grid (responsive: single column on mobile). Left column contains heading 'Welcome to Women's World', descriptive text about the store on J.K. Road Bhopal, and 'Explore Products' button with smooth scroll to Products section. Right column displays generated about illustration from frontend/public/assets/generated/about-illustration.dim_600x400.png with rounded corners."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render AboutSection component in the main layout after HeroSection."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Build Products section with responsive 4-card grid showcasing women's fashion categories with hover effects",
+      "acceptanceCriteria": [
+        "Grid is responsive (auto-fit, min 250px columns)",
+        "Each card has emoji icon, title, and description",
+        "Cards animate upward on hover with a subtle shadow"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProductsSection.tsx",
+          "operation": "create",
+          "description": "Create ProductsSection component with responsive 4-card grid (auto-fit, min 250px). Cards showcase: Women's Clothing (dresses, sarees, Kurtis), Accessories (bags, jewelry), Footwear (heels, sandals, shoes), and Beauty Products (cosmetics, skincare, fragrances). Each card includes emoji icon, category title, and short description. Apply hover lift effect with subtle shadow using Tailwind transform and shadow utilities."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ProductsSection component in the main layout after AboutSection."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create Contact section with two columns showing store info panel and map placeholder",
+      "acceptanceCriteria": [
+        "Two-column grid on desktop, single column on mobile",
+        "Each contact item has a circular pink icon, bold label, and detail text",
+        "Map placeholder panel has a minimum height of 300px and rounded corners"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ContactSection.tsx",
+          "operation": "create",
+          "description": "Create ContactSection component with two-column grid (responsive: single column on mobile). Left column is styled info panel showing Address (J.K. Road, Bhopal, Madhya Pradesh), Phone (+91 755XXXXXXX), and Hours (Mon–Sat: 10:00 AM – 8:00 PM), each with circular pink icon, bold label, and detail text. Right column shows styled map placeholder panel with label '📍 Map Location - J.K. Road, Bhopal' and minimum height 300px with rounded corners."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ContactSection component in the main layout after ProductsSection."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Add footer with dark background displaying copyright and location text centered",
+      "acceptanceCriteria": [
+        "Footer is dark-background with white text",
+        "Both lines of text are centered"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create Footer component with dark background (#333) displaying '© 2024 Women's World. All Rights Reserved.' and 'Located at J.K. Road, Bhopal' centered with white text."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Footer component at the bottom of the main layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Apply consistent rose-pink visual theme throughout the app with custom styling and decorative elements",
+      "acceptanceCriteria": [
+        "All interactive buttons use #e91e63 with rounded-pill style and hover lift + glow",
+        "Section titles have a centered 80px wide, 4px thick pink underline",
+        "Color scheme is consistent across all sections"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define CSS custom properties for rose-pink theme: --primary: #e91e63, --secondary: #fce4ec. Add global styles for section headings with centered decorative pink underline bar (80px wide, 4px thick). Set font family to 'Segoe UI'. Define utility classes for pill-style buttons with hover lift and pink glow effects."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom colors (primary: #e91e63, secondary: #fce4ec, gradient colors). Configure custom animations for button hover effects and fadeInUp entrance animations."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Render generated hero background image as static asset and use it in hero section",
+      "acceptanceCriteria": [
+        "Hero background image loads from /assets/generated/hero-bg.dim_1440x900.jpg",
+        "Dark overlay (rgba 0,0,0,0.5) renders on top of the image"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Update HeroSection to use generated hero background image from frontend/public/assets/generated/hero-bg.dim_1440x900.jpg as background with dark overlay (rgba 0,0,0,0.5). Reference the exact generated filename in the background-image CSS property."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Render generated about illustration as static asset and display it in About section",
+      "acceptanceCriteria": [
+        "About image loads from /assets/generated/about-illustration.dim_600x400.png",
+        "Image is displayed with rounded corners and fills the right column"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AboutSection.tsx",
+          "operation": "modify",
+          "description": "Update AboutSection to use generated about illustration from frontend/public/assets/generated/about-illustration.dim_600x400.png in the right column. Reference the exact generated filename in the img src attribute with rounded corners styling."
+        }
+      ]
+    }
+  ]
+}

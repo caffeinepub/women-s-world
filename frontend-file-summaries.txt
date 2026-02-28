@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Root application component that composes all page sections (Header, HeroSection, AboutSection, ProductsSection, ContactSection, Footer) in a single-page layout.",
+  "frontend/src/components/Header.tsx": "Fixed top navigation header with the Women's World logo, smooth-scroll nav links, scroll-triggered gradient shift, and a mobile hamburger menu with animated dropdown.",
+  "frontend/src/components/HeroSection.tsx": "Full-viewport hero section with the generated background image, dark overlay, animated headline/subtitle/CTA, and a scroll indicator widget.",
+  "frontend/src/components/AboutSection.tsx": "Two-column about section with store description text and an \"Explore Products\" CTA on the left, and the generated about illustration image on the right; collapses to single column on mobile.",
+  "frontend/src/components/ProductsSection.tsx": "Responsive 4-card product grid on a blush background showcasing Women's Clothing, Accessories, Footwear, and Beauty Products with emoji icons and hover lift effects.",
+  "frontend/src/components/ContactSection.tsx": "Two-column contact section with a blush info panel showing address, phone, and hours with circular rose icons, and a styled map placeholder with a Google Maps link.",
+  "frontend/src/components/Footer.tsx": "Dark charcoal footer with the store logo, location text, dynamic copyright year, and caffeine.ai attribution with UTM tracking.",
+  "frontend/src/index.css": "Global stylesheet importing Playfair Display and Inter fonts, defining the rose-pink OKLCH color system, header gradient classes, pill button styles, section underline accent, and fadeInUp keyframe animations.",
+  "frontend/tailwind.config.js": "Extended Tailwind config adding Playfair Display/Inter font families, brand color tokens (rose, blush, charcoal), rose-glow shadow, and all existing shadcn/ui color tokens."
+}

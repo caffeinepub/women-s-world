@@ -1,0 +1,199 @@
+{
+  "kind": "build_request",
+  "title": "Women's World Fashion Store Website",
+  "projectName": "Women's World",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Implement a fixed top navigation header with the logo '👗 Women's World', nav links (Home, About, Products, Contact) with smooth scroll, and a hamburger menu toggle for mobile viewports.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "<div class=\"logo\">👗 Women's World</div>",
+          "<li><a href=\"#home\">Home</a></li>"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Header is fixed at the top and visible on scroll",
+        "Nav links smoothly scroll to their respective sections",
+        "On mobile (≤768px), nav links are hidden and a hamburger icon toggles them",
+        "Header background subtly shifts gradient on scroll past 100px"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Build a full-viewport hero section displaying the store name 'Women's World', subtitle 'Your Destination for Fashion & Style in Bhopal', and a 'Visit Us Today' CTA button linking to the Contact section. Use the generated hero background image as the section background with a dark overlay.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "<h1>Women's World</h1>",
+          "<p>Your Destination for Fashion & Style in Bhopal</p>",
+          "<a href=\"#contact\" class=\"btn\">Visit Us Today</a>"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section fills 100vh",
+        "Headline, subtitle, and CTA button are centered",
+        "FadeInUp entrance animations are applied to headline, subtitle, and button with staggered delays",
+        "CTA button scrolls smoothly to the Contact section"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create an About section with a two-column layout: left column has a heading 'Welcome to Women's World', descriptive text about the store on J.K. Road Bhopal, and an 'Explore Products' button; right column displays the generated about illustration image.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "<h3>Welcome to Women's World</h3>",
+          "Located conveniently on J.K. Road, we have been serving our customers"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Two-column grid on desktop, single column on mobile",
+        "'Explore Products' button scrolls to the Products section",
+        "Generated about image renders in the right column with rounded corners"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build a Products section with a responsive 4-card grid showcasing: Women's Clothing (dresses, sarees, Kurtis), Accessories (bags, jewelry), Footwear (heels, sandals, shoes), and Beauty Products (cosmetics, skincare, fragrances). Each card has an emoji icon, category title, and short description. Cards lift with a hover effect.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "<h3>Women's Clothing</h3>",
+          "<h3>Accessories</h3>",
+          "<h3>Footwear</h3>",
+          "<h3>Beauty Products</h3>"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Grid is responsive (auto-fit, min 250px columns)",
+        "Each card has emoji icon, title, and description",
+        "Cards animate upward on hover with a subtle shadow"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create a Contact section with two columns: left column is a styled info panel showing Address (J.K. Road, Bhopal, Madhya Pradesh), Phone (+91 755XXXXXXX), and Hours (Mon–Sat: 10:00 AM – 8:00 PM) each with a circular pink icon; right column shows a styled map placeholder panel with the label '📍 Map Location - J.K. Road, Bhopal'.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "J.K. Road, Bhopal, Madhya Pradesh",
+          "+91 755XXXXXXX",
+          "Mon - Sat: 10:00 AM - 8:00 PM"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Two-column grid on desktop, single column on mobile",
+        "Each contact item has a circular pink icon, bold label, and detail text",
+        "Map placeholder panel has a minimum height of 300px and rounded corners"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Add a footer with dark background (#333) displaying '© 2024 Women's World. All Rights Reserved.' and 'Located at J.K. Road, Bhopal' centered.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "© 2024 Women's World. All Rights Reserved.",
+          "Located at J.K. Road, Bhopal"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer is dark-background with white text",
+        "Both lines of text are centered"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Apply a consistent rose-pink visual theme throughout the app: primary color #e91e63, secondary/background tint #fce4ec, gradient header from #e91e63 to #c2185b, rounded pill-style CTA buttons with hover lift and pink glow, pink section-title underline accent, and the 'Segoe UI' font family. Ensure all section headings have a centered decorative pink underline bar.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "--primary: #e91e63;",
+          "--secondary: #fce4ec;",
+          "background: linear-gradient(135deg, var(--primary), #c2185b)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All interactive buttons use #e91e63 with rounded-pill style and hover lift + glow",
+        "Section titles have a centered 80px wide, 4px thick pink underline",
+        "Color scheme is consistent across all sections"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Render the generated hero background image as a static asset at frontend/public/assets/generated/hero-bg.dim_1440x900.jpg and use it as the hero section background behind the dark overlay.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200')"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero background image loads from /assets/generated/hero-bg.dim_1440x900.jpg",
+        "Dark overlay (rgba 0,0,0,0.5) renders on top of the image"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Render the generated about section illustration as a static asset at frontend/public/assets/generated/about-illustration.dim_600x400.png and display it in the About section's right column.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "<div class=\"about-image\">🛍️</div>"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About image loads from /assets/generated/about-illustration.dim_600x400.png",
+        "Image is displayed with rounded corners and fills the right column"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use only the React + Tailwind + TypeScript frontend stack; do not use plain HTML/CSS/JS files.",
+    "No backend persistence is required; all content is static.",
+    "Phone number must remain as placeholder: +91 755XXXXXXX"
+  ],
+  "nonGoals": [
+    "E-commerce functionality (cart, checkout, payments)",
+    "Backend product catalog or CMS",
+    "Real map/geolocation integration",
+    "User authentication"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Bright, upscale women's fashion boutique storefront interior with warm lighting, clothing racks with colorful garments, and an elegant retail atmosphere (hero-bg.dim_1440x900.jpg)",
+      "Warm illustrated flat-art scene of a stylish shopping bag surrounded by feminine fashion items like flowers, accessories, and fabric swatches on a soft pink background (about-illustration.dim_600x400.png)"
+    ],
+    "edits": []
+  }
+}

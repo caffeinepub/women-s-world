@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+
+    /* Rose-pink brand palette */
+    --background: 1 0 0;
+    --foreground: 0.18 0.01 20;
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.01 20;
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.01 20;
+    --primary: 0.52 0.22 0;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.96 0.03 0;
+    --secondary-foreground: 0.18 0.01 20;
+    --muted: 0.96 0.03 0;
+    --muted-foreground: 0.55 0.02 20;
+    --accent: 0.96 0.03 0;
+    --accent-foreground: 0.18 0.01 20;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+    --border: 0.91 0.02 0;
+    --input: 0.91 0.02 0;
+    --ring: 0.52 0.22 0;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.18 0.01 20;
+    --sidebar-primary: 0.52 0.22 0;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.96 0.03 0;
+    --sidebar-accent-foreground: 0.18 0.01 20;
+    --sidebar-border: 0.91 0.02 0;
+    --sidebar-ring: 0.52 0.22 0;
+  }
+
+  .dark {
+    --background: 0.145 0 0;
+    --foreground: 0.985 0 0;
+    --card: 0.205 0 0;
+    --card-foreground: 0.985 0 0;
+    --popover: 0.269 0 0;
+    --popover-foreground: 0.985 0 0;
+    --primary: 0.52 0.22 0;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.269 0 0;
+    --secondary-foreground: 0.985 0 0;
+    --muted: 0.269 0 0;
+    --muted-foreground: 0.708 0 0;
+    --accent: 0.371 0 0;
+    --accent-foreground: 0.985 0 0;
+    --destructive: 0.704 0.191 22.216;
+    --destructive-foreground: 0.205 0 0;
+    --border: 1 0 0 / 10%;
+    --input: 1 0 0 / 15%;
+    --ring: 0.52 0.22 0;
+    --chart-1: 0.488 0.243 264.376;
+    --chart-2: 0.696 0.17 162.48;
+    --chart-3: 0.769 0.188 70.08;
+    --chart-4: 0.627 0.265 303.9;
+    --chart-5: 0.645 0.246 16.439;
+    --sidebar: 0.205 0 0;
+    --sidebar-foreground: 0.985 0 0;
+    --sidebar-primary: 0.52 0.22 0;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.269 0 0;
+    --sidebar-accent-foreground: 0.985 0 0;
+    --sidebar-border: 1 0 0 / 10%;
+    --sidebar-ring: 0.52 0.22 0;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Header gradient states */
+  .header-default {
+    background: linear-gradient(135deg, oklch(0.52 0.22 0), oklch(0.44 0.20 0));
+  }
+
+  .header-scrolled {
+    background: linear-gradient(135deg, oklch(0.44 0.20 0), oklch(0.52 0.22 0));
+  }
+
+  /* Primary CTA button */
+  .btn-primary {
+    display: inline-block;
+    padding: 0.875rem 2.5rem;
+    background: linear-gradient(135deg, oklch(0.52 0.22 0), oklch(0.44 0.20 0));
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
+    border-radius: 9999px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 4px 15px oklch(0.52 0.22 0 / 0.3);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px oklch(0.52 0.22 0 / 0.45);
+  }
+
+  .btn-primary:active {
+    transform: translateY(-1px);
+  }
+
+  /* Section title underline accent */
+  .section-underline {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, oklch(0.52 0.22 0), oklch(0.65 0.18 0));
+    margin: 0 auto;
+    border-radius: 9999px;
+  }
+}
+
+/* Keyframe animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scrollDot {
+  0%, 100% { opacity: 1; transform: translateY(0); }
+  50% { opacity: 0.3; transform: translateY(6px); }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.9s ease both;
+}
+
+.animate-fade-in-up-delay {
+  animation: fadeInUp 0.9s ease 0.3s both;
+}
+
+.animate-fade-in-up-delay2 {
+  animation: fadeInUp 0.9s ease 0.6s both;
+}
+
+.animate-scroll-dot {
+  animation: scrollDot 1.5s ease-in-out infinite;
+}

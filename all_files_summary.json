@@ -1,0 +1,20 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as a placeholder backend with no implemented functionality.",
+  "feature_evidence.json": "Feature evidence report mapping each UI feature (header, hero, about, products, contact) to their implementing source files, components, and test IDs.",
+  "frontend-file-summaries.txt": "JSON document providing one-sentence descriptions of each frontend source file for documentation or build planning purposes.",
+  "frontend/index.css": "Global Tailwind CSS entry point defining OKLCH-based CSS custom properties for light and dark theme color tokens including sidebar, chart, and UI element variables.",
+  "frontend/index.html": "HTML entry point for the React app titled 'Women's World' that mounts the app into a root div and loads the main TypeScript module.",
+  "frontend/src/App.tsx": "Root React component that assembles the full single-page layout by composing Header, HeroSection, AboutSection, ProductsSection, ContactSection, and Footer.",
+  "frontend/src/components/AboutSection.tsx": "Two-column About section with store description text and an 'Explore Products' smooth-scroll CTA on the left, and a generated illustration image on the right.",
+  "frontend/src/components/ContactSection.tsx": "Two-column Contact section with a blush info panel showing address, phone, and hours with rose icon circles, and a map placeholder with a Google Maps link.",
+  "frontend/src/components/Footer.tsx": "Dark charcoal footer displaying the store logo, location, dynamic copyright year, and a caffeine.ai attribution link with UTM tracking.",
+  "frontend/src/components/Header.tsx": "Fixed top navigation header with the Women's World logo, smooth-scroll desktop nav links, scroll-triggered background transition, and a mobile hamburger menu with animated dropdown.",
+  "frontend/src/components/HeroSection.tsx": "Full-viewport hero section with a generated background image, dark overlay, animated headline/subtitle/CTA button, and a bouncing scroll indicator widget.",
+  "frontend/src/components/ProductsSection.tsx": "Responsive 4-card product grid on a blush background showcasing Women's Clothing, Accessories, Footwear, and Beauty Products with emoji icons and hover lift/scale effects.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and caches an ICP backend actor using React Query, returning either an authenticated or anonymous actor based on the current Internet Identity, and invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an InternetIdentityProvider context and useInternetIdentity hook for managing ICP Internet Identity authentication, including login, logout, and identity persistence via AuthClient.",
+  "frontend/src/index.css": "Global stylesheet that imports Google Fonts, sets up Tailwind CSS layers, defines a rose-pink OKLCH CSS variable theme (light and dark), and declares reusable component styles and keyframe animations.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app with QueryClientProvider and InternetIdentityProvider wrappers around the root App component.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the default theme with OKLCH-based semantic color tokens, custom fonts (Inter and Playfair Display), border radii, shadows, and accordion animations, with typography, container-queries, and animate plugins.",
+  "project_state.json": "Project state metadata describing a Women's World fashion store single-page website for Bhopal, tracking implemented features, architectural notes, image requirements, and versioning."
+}
